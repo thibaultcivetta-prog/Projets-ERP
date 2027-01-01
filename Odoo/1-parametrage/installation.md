@@ -54,7 +54,7 @@ Configuration du serveur SRV01 pour l'accès distant sécurisé.
 Vérification des équipements connectés a/photu réseau VPN :
 Linux, macOS, Android et iOS.
 
-<img src="./tailscale-status-masque.webp" width="800">
+<img src="./Photos/tailscale-status-masque.webp" width="800">
 
 ---
 ---
