@@ -1,4 +1,3 @@
-
 # ERP & Automatisation
 
 ## 🔴 [← RETOUR AU PORTFOLIO PRINCIPAL](https://github.com/thibaultcivetta-prog/Portfolio#readme)
@@ -23,7 +22,7 @@ L'objectif est de concilier les dimensions techniques, fonctionnelles, organisat
 - Installation des modules métiers
 - Accès distant sécurisé via VPN
 
-[➡ Installation et paramétrage](./Odoo/Installation/README.md)
+[➡ Installation et paramétrage](./Odoo/1-Parametrage/Installation.md)
 
 ---
 
