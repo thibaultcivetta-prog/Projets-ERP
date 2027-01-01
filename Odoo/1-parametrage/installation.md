@@ -31,8 +31,32 @@ Déployer une solution ERP autonome, accessible localement et à distance, perme
 - Création des volumes persistants
 - Démarrage et vérification des services
 
-### 📷 Captures d'écran
+### 🖥️ Installation et administration du serveur Ubuntu
 
+Accès au serveur physique SRV01 depuis un poste Windows via RDP.
+
+<img src="./1-parametrage/Photos/RDP-masque.webp" width="800">
+
+### 🐳 Déploiement Docker
+
+Organisation de l'environnement d'hébergement Odoo.
+
+<img src="./1-parametrage/Photos/docker.webp" width="800">
+
+### 🔐 Configuration du VPN Tailscale
+
+Configuration du serveur SRV01 pour l'accès distant sécurisé.
+
+<img src="./1-parametrage/Photos/tailscale-masque.webp" width="800">
+
+### Accès multiplateforme
+
+Vérification des équipements connectés au réseau VPN :
+Linux, macOS, Android et iOS.
+
+<img src="./1-parametrage/photos/tailscale-status-masque.webp" width="800">
+
+---
 ---
 
 ## 2. Paramétrage fonctionnel initial
