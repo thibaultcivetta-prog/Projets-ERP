@@ -1,4 +1,3 @@
-
 # ⚙️ Odoo – Installation et paramétrage initial
 
 [⬅️ Retour aux projets ERP](../../README.md)
@@ -64,9 +63,9 @@ Déployer une solution ERP autonome, accessible localement et à distance, perme
 
 | Base | Finalité |
 |---|---|
-| VTC | Gestion d'une activité réelle |
-| Restaurant | Simulation d'un établissement de restauration |
-| Transport | Modélisation d'une entreprise de transport de voyageurs |
+| VTC | Gestion d'une activité individuelle de transport VTC |
+| Restaurant | Gestion d'un établissement de restauration |
+| Transport | Gestion d'une entreprise de transport de voyageurs |
 
 Chaque environnement dispose de sa propre base de données et d'un paramétrage adapté à son activité.
 
