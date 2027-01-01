@@ -41,7 +41,7 @@ Accès au serveur physique SRV01 depuis un poste Windows via RDP.
 
 Organisation de l'environnement d'hébergement Odoo.
 
-<img src="./Photos/docker.webp" width="800">
+<img src="./Photos/docker-status.webp" width="800">
 
 ### 🔐 Configuration du VPN Tailscale
 
