@@ -47,7 +47,7 @@ Organisation de l'environnement d'hébergement Odoo.
 
 Configuration du serveur SRV01 pour l'accès distant sécurisé.
 
-<img src="./Photos/tailscale-status-masque.webp" width="800">
+<img src="./Photos/tailscale-masque.webp" width="800">
 
 ### Accès multiplateforme
 
