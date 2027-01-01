@@ -35,26 +35,26 @@ Déployer une solution ERP autonome, accessible localement et à distance, perme
 
 Accès au serveur physique SRV01 depuis un poste Windows via RDP.
 
-<img src="./1-parametrage/Photos/RDP-masque.webp" width="800">
+<img src="./Photos/RDP-masque.webp" width="800">
 
 ### 🐳 Déploiement Docker
 
 Organisation de l'environnement d'hébergement Odoo.
 
-<img src="./1-parametrage/Photos/docker.webp" width="800">
+<img src="./Photos/docker.webp" width="800">
 
 ### 🔐 Configuration du VPN Tailscale
 
 Configuration du serveur SRV01 pour l'accès distant sécurisé.
 
-<img src="./1-parametrage/Photos/tailscale-masque.webp" width="800">
+<img src="./Photos/tailscale-masque.webp" width="800">
 
 ### Accès multiplateforme
 
-Vérification des équipements connectés au réseau VPN :
+Vérification des équipements connectés a/photu réseau VPN :
 Linux, macOS, Android et iOS.
 
-<img src="./1-parametrage/photos/tailscale-status-masque.webp" width="800">
+<img src="./tailscale-status-masque.webp" width="800">
 
 ---
 ---
